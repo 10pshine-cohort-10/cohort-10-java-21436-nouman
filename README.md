@@ -10,7 +10,7 @@ cohort-10-java-21436-nouman/
 ├── .gitignore                # Root git ignore rules
 ├── README.md                 # Project overview and setup instructions
 ├── backend/                  # Spring Boot (Java 21, Maven) REST API
-│   ├── database/             # SQL Server schema scripts
+│   ├── database/             # Planned: SQL Server schema scripts (PR #2)
 │   ├── mvnw / mvnw.cmd       # Maven Wrapper scripts
 │   ├── pom.xml               # Backend dependencies and build configuration
 │   └── src/
@@ -34,11 +34,11 @@ cohort-10-java-21436-nouman/
     ├── package.json
     ├── vite.config.js
     └── src/
-        ├── api/              # Axios client & API service functions
-        ├── components/       # Reusable UI components & modals
-        ├── context/          # React Context providers (AuthContext)
-        ├── pages/            # Application screens (Login, Register, Contacts, Profile)
-        └── utils/            # Validation and formatting helpers
+        ├── api/              # Planned: Axios client & API service functions (PR #6-#7)
+        ├── components/       # Planned: Reusable UI components & modals (PR #6-#7)
+        ├── context/          # Planned: React Context providers (AuthContext) (PR #6)
+        ├── pages/            # Planned: Application screens (Login, Register, Contacts, Profile) (PR #6-#7)
+        └── utils/            # Planned: Validation and formatting helpers (PR #6-#7)
 ```
 
 ## Technology Stack
@@ -63,6 +63,7 @@ cd backend
 ```
 
 ### Frontend
+From the repository root (if you are still inside `backend/`, run `cd ..` first):
 ```powershell
 cd frontend
 npm install
